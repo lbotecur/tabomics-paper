@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """08. Feature recovery on synthetic tables with known informative features (results/raw/importance/synthetic.csv).
 
     python scripts/08_importance_synthetic.py                              # the widths of TabPFN-Wide

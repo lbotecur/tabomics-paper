@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """10. Sample embeddings on the mRNA tasks of MLOmics and Shamir (results/raw/embeddings/).
 
     python scripts/10_embeddings.py --data-root /path/to/data

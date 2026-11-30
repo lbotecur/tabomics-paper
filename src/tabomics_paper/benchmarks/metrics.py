@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """Metrics, computed as TabPFN-Wide does (analysis/multiomics_feature_reduction.py).
 
 Brought from tabomics 0.1.0 (src/tabomics/benchmarks/metrics.py), where it was part of the package until 0.2.0.

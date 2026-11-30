@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """Helpers shared by the numbered scripts: the data root, the paths of this repository, SHA-256 and manifests."""
 
 from __future__ import annotations

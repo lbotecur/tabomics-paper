@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """The weights of the other models, each fixed to a source, a revision and a SHA-256, downloaded once and checked.
 
 The packages of these models download their weights by file name, without fixing a revision: a new file under the

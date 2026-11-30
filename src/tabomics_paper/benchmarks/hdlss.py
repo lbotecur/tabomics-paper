@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """HDLSS suite: 15 high-dimensional, low-sample-size datasets of scikit-feature, as in TabPFN-Wide.
 
 Prepared exactly as TabPFN-Wide does (analysis/hdlss_benchmark.py), so the folds are theirs: rows shuffled with

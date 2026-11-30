@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """MLOmics suite: TCGA cancer-subtype classification (BRCA, COAD, GBM, LGG, OV), as in TabPFN-Wide.
 
 Read as TabPFN-Wide reads them (analysis/load_mm_data.py and analysis/data.py), so the tasks and folds are theirs:

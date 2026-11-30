@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """06. Means, Wilcoxon with Holm, Friedman with Nemenyi, ablations, cost and the development datasets.
 
     python scripts/06_statistics.py

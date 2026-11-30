@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """Shamir suite: TCGA multi-omics benchmark of Rappoport & Shamir (2018), with subtype labels as in TabPFN-Wide.
 
 Breast (PAM50), gbm (expression subtype) and sarcoma (histological type); colon is left out (its labels are not

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """02. Every task as loaded for the paper, and its folds (manifests/tasks.tsv, manifests/folds/).
 
     python scripts/02_folds.py --data-root /path/to/data            # compare with the manifests
