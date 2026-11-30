@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """00. Downloads the data of the three benchmarks into the data folder, in the layout the loaders read.
 
     python scripts/00_download_data.py --data-root /path/to/data

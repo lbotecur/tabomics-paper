@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """Benchmark suites of the paper (HDLSS, MLOmics, Shamir), with fixed folds, and a runner for any model.
 
 Brought from tabomics 0.1.0 (tabomics.benchmarks), where they were part of the package until 0.2.0; the OpenML-CC18

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """05. The other models of the paper on every fold of HDLSS, MLOmics and Shamir (results/raw/).
 
     python scripts/05_benchmarks_baselines.py --data-root /path/to/data --models tabpfn-3.5:n1 tabpfn-3.5:n8

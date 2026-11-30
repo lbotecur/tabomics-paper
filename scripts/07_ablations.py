@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """07. Ablations of TabOmics v2.5 on every fold of HDLSS, MLOmics and Shamir (results/raw/ablations/).
 
     python scripts/07_ablations.py --data-root /path/to/data --models tabomics-v2.5:n1:clip100

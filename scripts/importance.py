@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """Feature importance of each method of the paper, scored the same way (scripts 08 and 09).
 
 Every method is fitted on the same training rows and returns one score per column (higher means more important; NaN

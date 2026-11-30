@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """04. TabOmics v2 and v2.5, with 1 and 8 ensemble members, on every fold of HDLSS, MLOmics and Shamir (results/raw/).
 
     python scripts/04_benchmarks_tabomics.py --data-root /path/to/data

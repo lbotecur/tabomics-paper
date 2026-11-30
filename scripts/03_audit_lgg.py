@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (C) 2026 Luis Bote-Curiel
+# Copyright (C) 2026 IODA group (Universidad Rey Juan Carlos)
 """03. Audit of the LGG methylation task of MLOmics (results/audit/lgg_methylation.json).
 
     python scripts/03_audit_lgg.py --data-root /path/to/data
